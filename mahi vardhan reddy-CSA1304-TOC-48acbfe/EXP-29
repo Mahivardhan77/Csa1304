@@ -1,0 +1,36 @@
+Automaton Simulator, v1.0
+dpda {
+	alphabet {abcd*}
+	state {
+		initial {yes}
+		coord {260 317}
+	}
+	state {
+		coord {466 316}
+	}
+	state {
+		final {yes}
+		coord {758 318}
+	}
+	edge 0 1 {
+		transits {b}
+		offset {0.5235987755982988}
+		stacktop {a}
+		action {pop}
+	}
+	edge 1 2 {
+		transits {*}
+		offset {0.698445750899846}
+	}
+	edge 1 1 {
+		transits {b}
+		offset {2.356194490192345}
+		stacktop {a}
+		action {pop}
+	}
+	edge 0 0 {
+		transits {a}
+		offset {2.356194490192345}
+		action {push a}
+	}
+}
